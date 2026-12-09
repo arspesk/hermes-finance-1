@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.0](https://github.com/apelabs-dev/hermes-finance/compare/v0.8.1...v0.9.0) (2026-12-09)
+
+
+### Features
+
+* add read-only Enable Banking account sync ([#59](https://github.com/apelabs-dev/hermes-finance/issues/59)) ([f051a90](https://github.com/apelabs-dev/hermes-finance/commit/f051a90bb1930972fb7258ff42296894c6ad844b)), closes [#58](https://github.com/apelabs-dev/hermes-finance/issues/58)
+
 ## [0.8.1](https://github.com/apelabs-dev/hermes-finance/compare/v0.8.0...v0.8.1) (2026-12-04)
 
 
